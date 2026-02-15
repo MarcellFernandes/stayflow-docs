@@ -1,0 +1,49 @@
+site_name: Digital Guest Check-In Documentation
+site_description: Diátaxis-based documentation portfolio demonstrating a hospitality digital check-in workflow
+site_author: Marcell Vaz Fernandes
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+
+  - Tutorials:
+      - First reservation to digital check-in: tutorials/first-reservation.md
+      - Completing a guest check-in: tutorials/guest-completion.md
+      - Reception confirmation workflow: tutorials/reception-workflow.md
+
+  - How-to guides:
+      - Resend reservation data: how-to/resend-reservation.md
+      - Recover incomplete check-in: how-to/recover-checkin.md
+      - Handle PMS integration failure: how-to/integration-failure.md
+      - Validate FRNH generation: how-to/validate-frnh.md
+      - Assist on-site guest completion: how-to/on-site-assistance.md
+      - Configure reminder notifications: how-to/reminders.md
+      - Manage form templates: how-to/form-templates.md
+
+  - Reference:
+      - Status lifecycle: reference/status-lifecycle.md
+      - Data model overview: reference/data-model.md
+      - PMS integration methods: reference/pms-integration.md
+      - Token access behavior: reference/token-behavior.md
+      - Document validation pipeline: reference/document-validation.md
+      - FRNH specification: reference/frnh-spec.md
+      - Reminder system behavior: reference/reminder-system.md
+      - Dashboard metrics: reference/dashboard-metrics.md
+      - Form configuration reference: reference/form-config.md
+      - Security and compliance: reference/security.md
+
+  - Explanation:
+      - Why digital check-in exists: explanation/why-digital-checkin.md
+      - Operational impact in hospitality: explanation/operational-impact.md
+      - PMS architecture model: explanation/architecture.md
+      - Standalone resilience strategy: explanation/resilience.md
+      - Legal compliance and FRNH: explanation/legal-compliance.md
+      - Guest experience vs reception workload: explanation/guest-experience.md
+      - System design philosophy: explanation/design-philosophy.md
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
